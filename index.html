@@ -3,28 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Stellar Media | Government Media & Communications Partner</title>
-  <meta name="description" content="Stellar Media delivers trusted media production, strategic communications, and digital solutions for government agencies. GSA-scheduled. Security-cleared.">
+  <title>Stellar Media | Government Digital Marketing Agency in Abu Dhabi</title>
+  <meta name="description" content="Stellar Media is Abu Dhabi's leading digital marketing agency for government. Strategic social media, media production, PR, and performance campaigns trusted by UAE government entities.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
+  <!-- Page Loader -->
+  <div class="loader" id="loader">
+    <div class="loader__logo">
+      <img src="https://stellarmedia.ae/wp-content/uploads/2023/07/Stellar-2.png" alt="Stellar Media" class="loader__img">
+    </div>
+    <div class="loader__bar"><div class="loader__progress"></div></div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
 
   <!-- Navigation -->
   <nav class="nav" id="nav">
     <div class="container nav__inner">
       <a href="#" class="nav__logo">
-        <span class="logo-icon">&#9733;</span>
-        <span>Stellar Media</span>
+        <img src="https://stellarmedia.ae/wp-content/uploads/2023/07/Stellar-2.png" alt="Stellar Media" height="40">
       </a>
       <div class="nav__links" id="navLinks">
         <a href="#services">Services</a>
-        <a href="#results">Results</a>
-        <a href="#process">Process</a>
-        <a href="#credentials">Credentials</a>
-        <a href="#contact" class="btn btn--sm">Get a Free Consultation</a>
+        <a href="#work">Our Work</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact" class="btn btn--sm btn--primary">Get Started</a>
       </div>
       <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation">
         <span></span><span></span><span></span>
@@ -33,66 +43,81 @@
   </nav>
 
   <!-- Hero Section -->
-  <header class="hero">
-    <div class="hero__bg">
-      <div class="hero__grid-overlay"></div>
-      <div class="hero__orb hero__orb--1"></div>
-      <div class="hero__orb hero__orb--2"></div>
-      <div class="hero__orb hero__orb--3"></div>
-    </div>
+  <header class="hero" id="hero">
+    <div class="hero__particles" id="particles"></div>
+    <div class="hero__overlay"></div>
     <div class="container hero__content">
-      <div class="hero__badge">Trusted by 50+ Government Agencies</div>
-      <h1 class="hero__title">
-        Strategic Media Solutions<br>
-        <span class="gradient-text">Built for Government</span>
-      </h1>
-      <p class="hero__subtitle">
-        Stellar Media delivers secure, compliant media production and digital communications
-        that help government agencies engage citizens, drive transparency, and achieve mission-critical objectives.
-      </p>
-      <div class="hero__cta">
-        <a href="#contact" class="btn btn--primary btn--lg">Request a Proposal</a>
-        <a href="#services" class="btn btn--outline btn--lg">View Our Capabilities</a>
+      <div class="hero__badge" data-animate="fade-up">
+        <span class="hero__badge-dot"></span>
+        Trusted by UAE Government Entities
       </div>
-      <div class="hero__trust">
-        <div class="hero__trust-item">
-          <span class="hero__trust-icon">&#128737;</span>
-          <span>Security Cleared</span>
-        </div>
-        <div class="hero__trust-item">
-          <span class="hero__trust-icon">&#9989;</span>
-          <span>GSA Scheduled</span>
-        </div>
-        <div class="hero__trust-item">
-          <span class="hero__trust-icon">&#128200;</span>
-          <span>Section 508 Compliant</span>
-        </div>
+      <h1 class="hero__title" data-animate="split-text">
+        Accelerate Your<br>
+        <span class="text-yellow">Government's</span><br>
+        Digital Presence
+      </h1>
+      <p class="hero__subtitle" data-animate="fade-up">
+        Abu Dhabi's leading strategic digital marketing agency — delivering social media management, media production, and performance campaigns for government entities across the UAE.
+      </p>
+      <div class="hero__cta" data-animate="fade-up">
+        <a href="#contact" class="btn btn--primary btn--lg magnetic">Request a Consultation</a>
+        <a href="#showreel" class="btn btn--ghost btn--lg magnetic">
+          <span class="btn__play">&#9654;</span>
+          Watch Showreel
+        </a>
       </div>
     </div>
     <div class="hero__scroll">
-      <span>Scroll to explore</span>
       <div class="hero__scroll-line"></div>
     </div>
   </header>
 
-  <!-- Stats Bar -->
+  <!-- Marquee Ticker -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <div class="marquee__content">
+        <span>Social Media Management</span><span class="marquee__dot"></span>
+        <span>Digital Marketing</span><span class="marquee__dot"></span>
+        <span>Media Production</span><span class="marquee__dot"></span>
+        <span>Event Coverage</span><span class="marquee__dot"></span>
+        <span>SEO & Content Strategy</span><span class="marquee__dot"></span>
+        <span>Public Relations</span><span class="marquee__dot"></span>
+        <span>AI-Enabled Creative Systems</span><span class="marquee__dot"></span>
+        <span>Paid Media Campaigns</span><span class="marquee__dot"></span>
+        <span>Performance Analytics</span><span class="marquee__dot"></span>
+        <span>Brand Messaging</span><span class="marquee__dot"></span>
+        <span>Social Media Management</span><span class="marquee__dot"></span>
+        <span>Digital Marketing</span><span class="marquee__dot"></span>
+        <span>Media Production</span><span class="marquee__dot"></span>
+        <span>Event Coverage</span><span class="marquee__dot"></span>
+        <span>SEO & Content Strategy</span><span class="marquee__dot"></span>
+        <span>Public Relations</span><span class="marquee__dot"></span>
+        <span>AI-Enabled Creative Systems</span><span class="marquee__dot"></span>
+        <span>Paid Media Campaigns</span><span class="marquee__dot"></span>
+        <span>Performance Analytics</span><span class="marquee__dot"></span>
+        <span>Brand Messaging</span><span class="marquee__dot"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats Section -->
   <section class="stats">
     <div class="container stats__grid">
-      <div class="stat">
-        <span class="stat__number" data-count="50">0</span><span class="stat__suffix">+</span>
-        <span class="stat__label">Government Agencies Served</span>
-      </div>
-      <div class="stat">
-        <span class="stat__number" data-count="500">0</span><span class="stat__suffix">+</span>
+      <div class="stat" data-animate="fade-up">
+        <span class="stat__number" data-count="150">0</span><span class="stat__suffix">+</span>
         <span class="stat__label">Projects Delivered</span>
       </div>
-      <div class="stat">
-        <span class="stat__number" data-count="98">0</span><span class="stat__suffix">%</span>
-        <span class="stat__label">Client Satisfaction Rate</span>
+      <div class="stat" data-animate="fade-up">
+        <span class="stat__number" data-count="50">0</span><span class="stat__suffix">+</span>
+        <span class="stat__label">Government Clients</span>
       </div>
-      <div class="stat">
-        <span class="stat__number" data-count="15">0</span><span class="stat__suffix">+</span>
-        <span class="stat__label">Years of Experience</span>
+      <div class="stat" data-animate="fade-up">
+        <span class="stat__number" data-count="98">0</span><span class="stat__suffix">%</span>
+        <span class="stat__label">Client Retention</span>
+      </div>
+      <div class="stat" data-animate="fade-up">
+        <span class="stat__number" data-count="10">0</span><span class="stat__suffix">+</span>
+        <span class="stat__label">Years of Excellence</span>
       </div>
     </div>
   </section>
@@ -100,327 +125,202 @@
   <!-- Services Section -->
   <section class="services" id="services">
     <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Our Capabilities</span>
-        <h2 class="section-title">End-to-End Media Services<br><span class="gradient-text">for the Public Sector</span></h2>
-        <p class="section-desc">From strategy to execution, we provide the full spectrum of media and communications services that government agencies need to connect with their audiences.</p>
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title">Strategic Solutions<br><span class="text-yellow">for Government</span></h2>
+        <p class="section-desc">From social media strategy to large-scale media production, we deliver full-spectrum digital marketing services tailored for government entities.</p>
       </div>
       <div class="services__grid">
-        <div class="service-card">
+        <div class="service-card glass" data-animate="fade-up">
+          <div class="service-card__number">01</div>
           <div class="service-card__icon">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 4V2h10v2M7 4h10M7 4H4v16h16V4h-3M8 9h8M8 13h5"/></svg>
           </div>
-          <h3 class="service-card__title">Video Production</h3>
-          <p class="service-card__desc">Broadcast-quality video content including PSAs, training materials, event coverage, and documentary-style storytelling for agency missions.</p>
-          <ul class="service-card__list">
-            <li>4K/HD Production</li>
-            <li>Motion Graphics & Animation</li>
-            <li>Drone & Aerial Footage</li>
-          </ul>
+          <h3>Strategic Social Media Management</h3>
+          <p>Algorithm-tailored content strategies that amplify government messaging and drive citizen engagement across all platforms.</p>
         </div>
-        <div class="service-card">
+        <div class="service-card glass" data-animate="fade-up">
+          <div class="service-card__number">02</div>
           <div class="service-card__icon">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
           </div>
-          <h3 class="service-card__title">Digital Strategy</h3>
-          <p class="service-card__desc">Data-driven digital campaigns that increase citizen engagement, improve public awareness, and support mission objectives across all platforms.</p>
-          <ul class="service-card__list">
-            <li>Social Media Management</li>
-            <li>Website Development</li>
-            <li>Digital Advertising</li>
-          </ul>
+          <h3>Media Production</h3>
+          <p>High-quality video production, event coverage, and documentary-style storytelling that brings government initiatives to life.</p>
         </div>
-        <div class="service-card">
+        <div class="service-card glass" data-animate="fade-up">
+          <div class="service-card__number">03</div>
           <div class="service-card__icon">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V9a2 2 0 012-2h2a2 2 0 012 2v9a2 2 0 01-2 2h-2z"/></svg>
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
           </div>
-          <h3 class="service-card__title">Strategic Communications</h3>
-          <p class="service-card__desc">Comprehensive communications planning, crisis messaging, public affairs support, and stakeholder engagement strategies.</p>
-          <ul class="service-card__list">
-            <li>Crisis Communications</li>
-            <li>Public Affairs</li>
-            <li>Media Relations</li>
-          </ul>
+          <h3>Paid Media & Performance</h3>
+          <p>Multi-funnel digital campaigns optimized for maximum ROI, reaching the right audience with precision targeting.</p>
         </div>
-        <div class="service-card">
+        <div class="service-card glass" data-animate="fade-up">
+          <div class="service-card__number">04</div>
           <div class="service-card__icon">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V9a2 2 0 012-2h2a2 2 0 012 2v9a2 2 0 01-2 2h-2z"/></svg>
           </div>
-          <h3 class="service-card__title">Creative Design</h3>
-          <p class="service-card__desc">Section 508 compliant design for print and digital assets, brand identity systems, infographics, and interactive experiences.</p>
-          <ul class="service-card__list">
-            <li>Brand Identity & Guidelines</li>
-            <li>Infographic Design</li>
-            <li>508-Compliant Materials</li>
-          </ul>
+          <h3>PR & Brand Messaging</h3>
+          <p>Comprehensive public relations, crisis communications, and strategic brand messaging that builds trust with citizens.</p>
         </div>
-        <div class="service-card">
+        <div class="service-card glass" data-animate="fade-up">
+          <div class="service-card__number">05</div>
           <div class="service-card__icon">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"/></svg>
           </div>
-          <h3 class="service-card__title">Event Production</h3>
-          <p class="service-card__desc">Full-service event production for town halls, conferences, virtual summits, and hybrid experiences with live streaming capabilities.</p>
-          <ul class="service-card__list">
-            <li>Live Event Production</li>
-            <li>Virtual & Hybrid Events</li>
-            <li>Multi-Camera Streaming</li>
-          </ul>
+          <h3>SEO & Content Strategy</h3>
+          <p>Industry-specific, high-intent content that drives organic traffic and positions government services where citizens search.</p>
         </div>
-        <div class="service-card">
+        <div class="service-card glass" data-animate="fade-up">
+          <div class="service-card__number">06</div>
           <div class="service-card__icon">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
           </div>
-          <h3 class="service-card__title">Analytics & Reporting</h3>
-          <p class="service-card__desc">Measurable outcomes with comprehensive analytics dashboards, campaign performance reports, and ROI tracking for every initiative.</p>
-          <ul class="service-card__list">
-            <li>Performance Dashboards</li>
-            <li>ROI Measurement</li>
-            <li>Audience Insights</li>
-          </ul>
+          <h3>AI-Enabled Creative Systems</h3>
+          <p>Next-generation creative solutions powered by AI, delivering faster turnaround and data-driven creative decisions.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Results / Case Studies -->
-  <section class="results" id="results">
+  <!-- Showreel Section -->
+  <section class="showreel" id="showreel">
     <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Proven Results</span>
-        <h2 class="section-title">Mission Impact<br><span class="gradient-text">You Can Measure</span></h2>
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Our Work</span>
+        <h2 class="section-title">See Our <span class="text-yellow">Impact</span></h2>
       </div>
-      <div class="results__grid">
-        <div class="result-card result-card--featured">
-          <div class="result-card__badge">Case Study</div>
-          <h3 class="result-card__title">Federal Health Agency — National Awareness Campaign</h3>
-          <p class="result-card__desc">Developed and executed a multi-platform public awareness campaign reaching 45M+ citizens, resulting in a 340% increase in program enrollment.</p>
-          <div class="result-card__metrics">
-            <div class="result-card__metric">
-              <span class="result-card__metric-value">45M+</span>
-              <span class="result-card__metric-label">Citizens Reached</span>
-            </div>
-            <div class="result-card__metric">
-              <span class="result-card__metric-value">340%</span>
-              <span class="result-card__metric-label">Enrollment Increase</span>
-            </div>
-            <div class="result-card__metric">
-              <span class="result-card__metric-value">12x</span>
-              <span class="result-card__metric-label">ROI Achieved</span>
-            </div>
-          </div>
-        </div>
-        <div class="result-card">
-          <div class="result-card__badge">Case Study</div>
-          <h3 class="result-card__title">Department of Defense — Training Media Overhaul</h3>
-          <p class="result-card__desc">Modernized training video library with 200+ hours of interactive e-learning content, reducing onboarding time by 60%.</p>
-          <div class="result-card__metrics">
-            <div class="result-card__metric">
-              <span class="result-card__metric-value">200+</span>
-              <span class="result-card__metric-label">Hours of Content</span>
-            </div>
-            <div class="result-card__metric">
-              <span class="result-card__metric-value">60%</span>
-              <span class="result-card__metric-label">Faster Onboarding</span>
-            </div>
-          </div>
-        </div>
-        <div class="result-card">
-          <div class="result-card__badge">Case Study</div>
-          <h3 class="result-card__title">State Government — Digital Transformation</h3>
-          <p class="result-card__desc">Complete digital presence redesign improving citizen satisfaction scores by 85% and reducing call center volume by 40%.</p>
-          <div class="result-card__metrics">
-            <div class="result-card__metric">
-              <span class="result-card__metric-value">85%</span>
-              <span class="result-card__metric-label">Satisfaction Boost</span>
-            </div>
-            <div class="result-card__metric">
-              <span class="result-card__metric-value">40%</span>
-              <span class="result-card__metric-label">Fewer Support Calls</span>
-            </div>
-          </div>
+      <div class="showreel__wrapper" data-animate="fade-up">
+        <div class="showreel__frame glass">
+          <iframe
+            src="https://www.youtube.com/embed/T7IWfeT_GiE?rel=0&modestbranding=1"
+            title="Stellar Media Showreel"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Process Section -->
-  <section class="process" id="process">
+  <!-- Testimonials Section -->
+  <section class="testimonials" id="testimonials">
     <div class="container">
-      <div class="section-header">
-        <span class="section-tag">How We Work</span>
-        <h2 class="section-title">A Streamlined Process<br><span class="gradient-text">Designed for Government</span></h2>
-        <p class="section-desc">We understand procurement timelines, compliance requirements, and security protocols. Our process is built to integrate seamlessly with government workflows.</p>
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Client Voices</span>
+        <h2 class="section-title">Trusted by <span class="text-yellow">Leaders</span></h2>
       </div>
-      <div class="process__timeline">
-        <div class="process__step">
-          <div class="process__step-number">01</div>
-          <div class="process__step-content">
-            <h3>Discovery & Consultation</h3>
-            <p>We conduct a thorough needs assessment, understanding your agency's mission, audience, compliance requirements, and project objectives.</p>
+      <div class="testimonials__grid">
+        <div class="testimonial-card glass" data-animate="fade-up">
+          <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>&ldquo;Produced outcomes more accurate and of greater quality than imagined. Their understanding of government communications is unmatched.&rdquo;</blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">NA</div>
+            <div>
+              <strong>Noura Al Tamimi</strong>
+              <span>Central Bank Youth Council, UAE</span>
+            </div>
           </div>
         </div>
-        <div class="process__step">
-          <div class="process__step-number">02</div>
-          <div class="process__step-content">
-            <h3>Strategy & Planning</h3>
-            <p>Our team develops a comprehensive media strategy with clear milestones, deliverables, and measurable KPIs aligned to your mission goals.</p>
+        <div class="testimonial-card glass" data-animate="fade-up">
+          <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>&ldquo;Stellar Media is the leading social media agency in Abu Dhabi. Their strategic approach and execution are consistently outstanding.&rdquo;</blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">JS</div>
+            <div>
+              <strong>James Swallow</strong>
+              <span>Commercial Director, Pro Partner Group</span>
+            </div>
           </div>
         </div>
-        <div class="process__step">
-          <div class="process__step-number">03</div>
-          <div class="process__step-content">
-            <h3>Production & Development</h3>
-            <p>Expert teams execute with precision — from video shoots and design sprints to web development and content creation — all within secure environments.</p>
+        <div class="testimonial-card glass" data-animate="fade-up">
+          <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>&ldquo;Employees are young, active, initiative-driven with great creativity. They transformed our entire digital presence.&rdquo;</blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">RC</div>
+            <div>
+              <strong>Ravi Chandran</strong>
+              <span>CEO, Liwa Minor / The Coffee Club</span>
+            </div>
           </div>
         </div>
-        <div class="process__step">
-          <div class="process__step-number">04</div>
-          <div class="process__step-content">
-            <h3>Review & Compliance</h3>
-            <p>Rigorous quality assurance including Section 508 accessibility checks, security reviews, and stakeholder approval cycles before delivery.</p>
-          </div>
-        </div>
-        <div class="process__step">
-          <div class="process__step-number">05</div>
-          <div class="process__step-content">
-            <h3>Launch & Optimization</h3>
-            <p>We deploy your media assets, monitor performance in real-time, and continuously optimize based on analytics and audience engagement data.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Credentials / Trust Section -->
-  <section class="credentials" id="credentials">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Why Government Trusts Us</span>
-        <h2 class="section-title">Credentials That<br><span class="gradient-text">Meet Your Standards</span></h2>
-      </div>
-      <div class="credentials__grid">
-        <div class="credential-card">
-          <div class="credential-card__icon">
-            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
-          </div>
-          <h3>Security Cleared Personnel</h3>
-          <p>Our staff holds active security clearances at multiple levels, ensuring safe handling of sensitive government projects and classified materials.</p>
-        </div>
-        <div class="credential-card">
-          <div class="credential-card__icon">
-            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
-          </div>
-          <h3>GSA Schedule Holder</h3>
-          <p>Simplified procurement through our GSA Schedule contract, enabling faster engagement and competitive pricing for federal agencies.</p>
-        </div>
-        <div class="credential-card">
-          <div class="credential-card__icon">
-            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-          </div>
-          <h3>Section 508 Expertise</h3>
-          <p>Every deliverable meets WCAG 2.1 AA and Section 508 accessibility standards, ensuring content reaches all citizens regardless of ability.</p>
-        </div>
-        <div class="credential-card">
-          <div class="credential-card__icon">
-            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
-          </div>
-          <h3>FedRAMP Aligned Workflows</h3>
-          <p>Our digital production workflows and storage systems align with FedRAMP security requirements, protecting your data at every stage.</p>
-        </div>
-        <div class="credential-card">
-          <div class="credential-card__icon">
-            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-          </div>
-          <h3>Diverse & Vetted Team</h3>
-          <p>SBA-certified small business with a diverse team of award-winning creatives, strategists, and technologists dedicated to public service.</p>
-        </div>
-        <div class="credential-card">
-          <div class="credential-card__icon">
-            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-          </div>
-          <h3>On-Time, On-Budget</h3>
-          <p>98% on-time delivery rate with transparent project management, regular status reports, and predictable billing — no surprises.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Testimonial -->
-  <section class="testimonial">
-    <div class="container">
-      <div class="testimonial__card">
-        <div class="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-        <blockquote class="testimonial__quote">
-          &ldquo;Stellar Media transformed how our agency communicates with the public. Their team understood our compliance needs from day one and delivered a campaign that exceeded every KPI we set. They're now our go-to media partner.&rdquo;
-        </blockquote>
-        <div class="testimonial__author">
-          <div class="testimonial__author-info">
-            <strong>Communications Director</strong>
-            <span>Federal Government Agency</span>
+        <div class="testimonial-card glass" data-animate="fade-up">
+          <div class="testimonial-card__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>&ldquo;Exceptionally professional, committed to building social media presence. They deliver beyond expectations every single time.&rdquo;</blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">JL</div>
+            <div>
+              <strong>Jade Leong</strong>
+              <span>Senior Project Manager, Success Resources</span>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CTA / Contact Section -->
+  <!-- Contact Section -->
   <section class="contact" id="contact">
     <div class="container">
       <div class="contact__inner">
-        <div class="contact__info">
-          <span class="section-tag">Get Started</span>
-          <h2 class="section-title">Ready to Elevate Your<br><span class="gradient-text">Agency's Media Presence?</span></h2>
-          <p class="contact__desc">Schedule a free consultation with our government media specialists. We'll assess your needs and deliver a tailored proposal — no obligation, no pressure.</p>
-          <div class="contact__benefits">
-            <div class="contact__benefit">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Free 30-minute consultation</span>
-            </div>
-            <div class="contact__benefit">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
-              <span>Custom proposal within 5 business days</span>
-            </div>
-            <div class="contact__benefit">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
-              <span>No obligation — just expert guidance</span>
-            </div>
-            <div class="contact__benefit">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
-              <span>GSA Schedule pricing available</span>
-            </div>
+        <div class="contact__info" data-animate="fade-up">
+          <span class="section-tag">Let's Talk</span>
+          <h2 class="section-title">Ready to Transform<br>Your <span class="text-yellow">Digital Strategy?</span></h2>
+          <p class="contact__desc">Get a free consultation with our government communications specialists. We'll craft a strategy tailored to your entity's goals.</p>
+          <div class="contact__methods">
+            <a href="https://wa.me/971559888290" class="contact__method glass magnetic" target="_blank" rel="noopener">
+              <div class="contact__method-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              </div>
+              <div>
+                <strong>WhatsApp</strong>
+                <span>+971 55 988 8290</span>
+              </div>
+            </a>
+            <a href="tel:+971559888290" class="contact__method glass magnetic">
+              <div class="contact__method-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              </div>
+              <div>
+                <strong>Call Us</strong>
+                <span>+971 55 988 8290</span>
+              </div>
+            </a>
           </div>
         </div>
-        <form class="contact__form" id="contactForm">
+        <form class="contact__form glass" id="contactForm" data-animate="fade-up">
+          <h3 class="contact__form-title">Get Your Free Consultation</h3>
           <div class="form-group">
-            <label for="name">Full Name *</label>
-            <input type="text" id="name" name="name" required placeholder="John Smith">
+            <input type="text" id="name" name="name" required placeholder="Full Name *">
           </div>
           <div class="form-group">
-            <label for="email">Government Email *</label>
-            <input type="email" id="email" name="email" required placeholder="john.smith@agency.gov">
+            <input type="email" id="email" name="email" required placeholder="Email Address *">
           </div>
           <div class="form-group">
-            <label for="agency">Agency / Organization *</label>
-            <input type="text" id="agency" name="agency" required placeholder="Department of...">
+            <input type="text" id="organization" name="organization" required placeholder="Organization / Entity *">
           </div>
           <div class="form-group">
-            <label for="service">Service Needed</label>
+            <input type="tel" id="phone" name="phone" placeholder="Phone Number">
+          </div>
+          <div class="form-group">
             <select id="service" name="service">
-              <option value="">Select a service...</option>
-              <option value="video">Video Production</option>
-              <option value="digital">Digital Strategy</option>
-              <option value="comms">Strategic Communications</option>
-              <option value="design">Creative Design</option>
-              <option value="events">Event Production</option>
+              <option value="">Select Service Needed...</option>
+              <option value="social-media">Social Media Management</option>
+              <option value="digital-marketing">Digital Marketing</option>
+              <option value="media-production">Media Production</option>
+              <option value="event-coverage">Event Coverage</option>
+              <option value="pr">PR & Communications</option>
+              <option value="seo">SEO & Content Strategy</option>
+              <option value="paid-media">Paid Media Campaigns</option>
               <option value="multiple">Multiple Services</option>
             </select>
           </div>
           <div class="form-group">
-            <label for="message">Project Details</label>
-            <textarea id="message" name="message" rows="4" placeholder="Tell us about your project, timeline, and any specific requirements..."></textarea>
+            <textarea id="message" name="message" rows="3" placeholder="Tell us about your project..."></textarea>
           </div>
-          <button type="submit" class="btn btn--primary btn--lg btn--full">Request Your Free Consultation</button>
-          <p class="form-disclaimer">Your information is secure and will never be shared. We respond within 1 business day.</p>
+          <button type="submit" class="btn btn--primary btn--lg btn--full magnetic">Send Request</button>
+          <p class="form-disclaimer">We respond within 24 hours. Your information is secure.</p>
         </form>
       </div>
     </div>
@@ -431,40 +331,27 @@
     <div class="container">
       <div class="footer__inner">
         <div class="footer__brand">
-          <a href="#" class="nav__logo">
-            <span class="logo-icon">&#9733;</span>
-            <span>Stellar Media</span>
-          </a>
-          <p>Strategic media solutions for government agencies. Trusted, secure, and mission-focused.</p>
+          <img src="https://stellarmedia.ae/wp-content/uploads/2023/07/Stellar-2.png" alt="Stellar Media" height="45">
+          <p>Strategic Digital Marketing Agency in Abu Dhabi. Trusted by government entities across the UAE.</p>
         </div>
-        <div class="footer__links">
-          <div class="footer__col">
-            <h4>Services</h4>
-            <a href="#services">Video Production</a>
-            <a href="#services">Digital Strategy</a>
-            <a href="#services">Strategic Communications</a>
-            <a href="#services">Creative Design</a>
-          </div>
-          <div class="footer__col">
-            <h4>Company</h4>
-            <a href="#results">Case Studies</a>
-            <a href="#credentials">Credentials</a>
-            <a href="#process">Our Process</a>
-            <a href="#contact">Contact</a>
-          </div>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/stellarmedia.ae/" target="_blank" rel="noopener" class="footer__social-link magnetic" aria-label="Instagram">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/watch?v=T7IWfeT_GiE" target="_blank" rel="noopener" class="footer__social-link magnetic" aria-label="YouTube">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
         </div>
       </div>
       <div class="footer__bottom">
         <p>&copy; 2026 Stellar Media. All rights reserved.</p>
-        <div class="footer__legal">
-          <a href="#">Privacy Policy</a>
-          <a href="#">Terms of Service</a>
-          <a href="#">Accessibility</a>
-        </div>
+        <a href="https://stellarmedia.ae" target="_blank" rel="noopener">stellarmedia.ae</a>
       </div>
     </div>
   </footer>
 
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
