@@ -465,6 +465,61 @@
     </div>
   </footer>
 
+  <!-- UAE Space Agency Chatbot -->
+  <div class="chatbot" id="chatbot">
+    <button class="chatbot__toggle" id="chatbotToggle" aria-label="Open UAE Space Agency Assistant">
+      <svg class="chatbot__toggle-icon chatbot__toggle-icon--open" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2C6.48 2 2 6.04 2 11c0 2.76 1.36 5.22 3.5 6.84V22l3.94-2.16c.83.22 1.68.16 2.56.16 5.52 0 10-4.04 10-9S17.52 2 12 2z"/>
+        <circle cx="8" cy="11" r="1" fill="currentColor"/>
+        <circle cx="12" cy="11" r="1" fill="currentColor"/>
+        <circle cx="16" cy="11" r="1" fill="currentColor"/>
+      </svg>
+      <svg class="chatbot__toggle-icon chatbot__toggle-icon--close" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+    <div class="chatbot__window" id="chatbotWindow">
+      <div class="chatbot__header">
+        <div class="chatbot__header-info">
+          <div class="chatbot__avatar">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+              <path d="M2 17l10 5 10-5"/>
+              <path d="M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="chatbot__header-title">UAE Space Agency</h3>
+            <span class="chatbot__header-status">AI Assistant — Online</span>
+          </div>
+        </div>
+      </div>
+      <div class="chatbot__messages" id="chatbotMessages">
+        <div class="chatbot__message chatbot__message--bot">
+          <div class="chatbot__message-content">
+            Welcome to the <strong>UAE Space Agency</strong> AI Assistant! I can help you learn about our missions, programs, and achievements. What would you like to know?
+          </div>
+        </div>
+        <div class="chatbot__suggestions" id="chatbotSuggestions">
+          <button class="chatbot__suggestion" data-query="Tell me about the Hope Mars Mission">Hope Mars Mission</button>
+          <button class="chatbot__suggestion" data-query="What are the UAE's space achievements?">Space Achievements</button>
+          <button class="chatbot__suggestion" data-query="Tell me about UAE astronaut programs">Astronaut Program</button>
+          <button class="chatbot__suggestion" data-query="What is the UAE Space Agency's mission?">Agency Mission</button>
+        </div>
+      </div>
+      <form class="chatbot__input-area" id="chatbotForm">
+        <input type="text" class="chatbot__input" id="chatbotInput" placeholder="Ask about UAE space programs..." autocomplete="off">
+        <button type="submit" class="chatbot__send" aria-label="Send message">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"/>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </div>
+
   <script src="script.js"></script>
 </body>
 </html>
