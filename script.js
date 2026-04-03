@@ -212,7 +212,14 @@ document.addEventListener('DOMContentLoaded', () => {
   function appendMessage(text, sender) {
     const div = document.createElement('div');
     div.className = `chatbot__message chatbot__message--${sender}`;
-    div.innerHTML = `<div class="chatbot__message-content">${text}</div>`;
+    const content = document.createElement('div');
+    content.className = 'chatbot__message-content';
+    if (sender === 'user') {
+      content.textContent = text;
+    } else {
+      content.innerHTML = text;
+    }
+    div.appendChild(content);
     chatbotMessages.appendChild(div);
     chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
   }
@@ -239,63 +246,53 @@ document.addEventListener('DOMContentLoaded', () => {
   function generateResponse(input) {
     const q = input.toLowerCase();
 
-    // Hope Mars Mission / Emirates Mars Mission
-    if (q.includes('hope') || q.includes('mars') || q.includes('al amal')) {
-      return `The <strong>Hope Probe (Al Amal)</strong> is the UAE's historic Mars orbiter, launched on <strong>July 20, 2020</strong> and arriving at Mars on <strong>February 9, 2021</strong>. It was the Arab world's first interplanetary mission, studying the Martian atmosphere, weather dynamics, and climate. The mission aims to build a complete picture of Mars' atmospheric layers and help scientists understand why Mars lost its hydrogen and oxygen into space.`;
+    // Services
+    if (q.includes('service') || q.includes('capabilities') || q.includes('offer') || q.includes('what do you do')) {
+      return `<strong>Stellar Media</strong> offers end-to-end media services for government agencies:<br><br>&#8226; <strong>Video Production</strong> — 4K/HD, motion graphics, drone footage<br>&#8226; <strong>Digital Strategy</strong> — Social media, web development, digital ads<br>&#8226; <strong>Strategic Communications</strong> — Crisis comms, public affairs, media relations<br>&#8226; <strong>Creative Design</strong> — Branding, infographics, 508-compliant materials<br>&#8226; <strong>Event Production</strong> — Live, virtual & hybrid events with streaming<br>&#8226; <strong>Analytics & Reporting</strong> — Performance dashboards & ROI tracking<br><br>All services are tailored for government compliance and security requirements.`;
     }
 
-    // Astronaut program
-    if (q.includes('astronaut') || q.includes('hazzaa') || q.includes('sultan') || q.includes('neyadi') || q.includes('alneyadi')) {
-      return `The <strong>UAE Astronaut Programme</strong> has made historic strides:<br><br>&#8226; <strong>Hazzaa AlMansoori</strong> — First Emirati in space (September 2019), visited the ISS on a Soyuz mission.<br>&#8226; <strong>Sultan AlNeyadi</strong> — First Arab astronaut to complete a <strong>6-month long-duration mission</strong> on the ISS (2023), conducting over 200 scientific experiments and performing a spacewalk.<br><br>The programme is managed by the Mohammed Bin Rashid Space Centre (MBRSC) and continues to select and train future astronauts.`;
+    // Credentials / trust
+    if (q.includes('credential') || q.includes('clearance') || q.includes('gsa') || q.includes('security') || q.includes('compliance') || q.includes('508') || q.includes('fedramp')) {
+      return `<strong>Stellar Media</strong> meets the highest government standards:<br><br>&#8226; <strong>Security Cleared Personnel</strong> — Active clearances at multiple levels<br>&#8226; <strong>GSA Schedule Holder</strong> — Simplified procurement & competitive pricing<br>&#8226; <strong>Section 508 Compliant</strong> — All deliverables meet WCAG 2.1 AA standards<br>&#8226; <strong>FedRAMP Aligned</strong> — Secure production workflows & data storage<br>&#8226; <strong>SBA-Certified</strong> — Small business with a diverse, vetted team<br>&#8226; <strong>98% On-Time Delivery</strong> — Transparent project management & billing`;
     }
 
-    // Agency mission / about
-    if (q.includes('mission') || q.includes('about') || q.includes('what is') || q.includes('overview') || q.includes('uae space agency')) {
-      return `The <strong>UAE Space Agency</strong> was established in <strong>2014</strong> to regulate and support the space sector in the United Arab Emirates. Its mission is to:<br><br>&#8226; Develop a world-class national space programme<br>&#8226; Advance scientific research and innovation<br>&#8226; Inspire future generations of Emirati scientists and engineers<br>&#8226; Diversify the UAE economy through space technology<br><br>The agency works alongside the <strong>Mohammed Bin Rashid Space Centre (MBRSC)</strong> and has positioned the UAE as a leading spacefaring nation.`;
+    // Process
+    if (q.includes('process') || q.includes('how do you work') || q.includes('how does') || q.includes('workflow') || q.includes('steps')) {
+      return `Our <strong>5-step process</strong> is designed for government workflows:<br><br><strong>01.</strong> <strong>Discovery & Consultation</strong> — Needs assessment, compliance & objectives<br><strong>02.</strong> <strong>Strategy & Planning</strong> — Milestones, deliverables & KPIs<br><strong>03.</strong> <strong>Production & Development</strong> — Expert execution in secure environments<br><strong>04.</strong> <strong>Review & Compliance</strong> — 508 checks, security reviews & approvals<br><strong>05.</strong> <strong>Launch & Optimization</strong> — Deployment, monitoring & continuous improvement<br><br>We understand procurement timelines and integrate seamlessly with agency workflows.`;
     }
 
-    // Achievements
-    if (q.includes('achievement') || q.includes('milestone') || q.includes('accomplishment') || q.includes('history')) {
-      return `Key <strong>UAE Space Achievements</strong>:<br><br>&#8226; <strong>2009</strong> — DubaiSat-1, first Emirati-built Earth observation satellite<br>&#8226; <strong>2013</strong> — DubaiSat-2 launched with higher resolution imaging<br>&#8226; <strong>2014</strong> — UAE Space Agency established<br>&#8226; <strong>2018</strong> — KhalifaSat, fully Emirati-built satellite<br>&#8226; <strong>2019</strong> — Hazzaa AlMansoori becomes first Emirati in space<br>&#8226; <strong>2020</strong> — Hope Probe launches to Mars<br>&#8226; <strong>2021</strong> — Hope Probe enters Mars orbit (first Arab interplanetary mission)<br>&#8226; <strong>2023</strong> — Sultan AlNeyadi's 6-month ISS mission<br>&#8226; <strong>2024</strong> — MBZ-Sat, the region's most advanced imaging satellite`;
+    // Proposal / contact / get started
+    if (q.includes('proposal') || q.includes('contact') || q.includes('get started') || q.includes('consultation') || q.includes('pricing') || q.includes('cost') || q.includes('quote')) {
+      return `We'd love to help! Here's how to get started:<br><br>&#8226; <strong>Free 30-minute consultation</strong> with our government media specialists<br>&#8226; <strong>Custom proposal</strong> delivered within 5 business days<br>&#8226; <strong>No obligation</strong> — just expert guidance<br>&#8226; <strong>GSA Schedule pricing</strong> available for federal agencies<br><br>Scroll down to our <strong>contact form</strong> or click <strong>"Request a Proposal"</strong> to get started. We respond within 1 business day!`;
     }
 
-    // Satellites
-    if (q.includes('satellite') || q.includes('khalifasat') || q.includes('dubaisat') || q.includes('mbz')) {
-      return `The UAE has developed several <strong>Earth observation satellites</strong>:<br><br>&#8226; <strong>DubaiSat-1 (2009)</strong> — 2.5m resolution, first Emirati remote sensing satellite<br>&#8226; <strong>DubaiSat-2 (2013)</strong> — 1m resolution, advanced imaging capabilities<br>&#8226; <strong>KhalifaSat (2018)</strong> — The first satellite fully designed and built by Emirati engineers, with 0.7m resolution<br>&#8226; <strong>MBZ-Sat (2024)</strong> — The most advanced commercial imaging satellite in the region with sub-meter resolution<br><br>These satellites support environmental monitoring, urban planning, and disaster response.`;
+    // Results / case studies
+    if (q.includes('result') || q.includes('case stud') || q.includes('portfolio') || q.includes('example') || q.includes('client')) {
+      return `Here are some of our <strong>proven results</strong>:<br><br>&#8226; <strong>Federal Health Agency</strong> — National awareness campaign reaching 45M+ citizens with a 340% enrollment increase and 12x ROI<br>&#8226; <strong>Department of Defense</strong> — Modernized 200+ hours of training content, reducing onboarding by 60%<br>&#8226; <strong>State Government</strong> — Digital transformation boosting citizen satisfaction by 85% and cutting support calls by 40%<br><br>We've served <strong>50+ government agencies</strong> across <strong>500+ projects</strong> with a <strong>98% satisfaction rate</strong>.`;
     }
 
-    // Mars 2117
-    if (q.includes('2117') || q.includes('colony') || q.includes('settlement') || q.includes('mars city')) {
-      return `<strong>Mars 2117</strong> is the UAE's ambitious 100-year plan to build the first human settlement on Mars by the year 2117. Key elements include:<br><br>&#8226; Development of Mars-related science and technology<br>&#8226; <strong>Mars Science City</strong> — A 1.9 million sq ft simulation facility in the Dubai desert<br>&#8226; Research in sustainable living, food production, and energy for Mars habitation<br>&#8226; International collaboration in space exploration<br><br>This project showcases the UAE's long-term vision for humanity's future in space.`;
+    // Video production
+    if (q.includes('video') || q.includes('film') || q.includes('production') || q.includes('drone') || q.includes('animation')) {
+      return `Our <strong>Video Production</strong> services include:<br><br>&#8226; <strong>4K/HD Production</strong> — Broadcast-quality content for any platform<br>&#8226; <strong>Motion Graphics & Animation</strong> — Engaging visual storytelling<br>&#8226; <strong>Drone & Aerial Footage</strong> — Cinematic perspectives for your projects<br>&#8226; <strong>PSAs & Training Materials</strong> — Mission-critical messaging<br>&#8226; <strong>Documentary-Style Storytelling</strong> — Compelling narratives for agency missions<br><br>All content is produced in secure, compliant environments.`;
     }
 
-    // Moon mission
-    if (q.includes('moon') || q.includes('lunar') || q.includes('rashid')) {
-      return `The <strong>Rashid Rover</strong> is the UAE's lunar exploration programme:<br><br>&#8226; <strong>Rashid 1</strong> — Launched in November 2022 aboard a SpaceX Falcon 9 as part of the ispace HAKUTO-R mission. Unfortunately, the lander lost contact during descent.<br>&#8226; <strong>Rashid 2</strong> — A follow-up rover mission planned in collaboration with international partners<br><br>Named after the late Sheikh Rashid bin Saeed Al Maktoum, the rover was designed and built by MBRSC to study the lunar surface, soil, and dust environment.`;
-    }
-
-    // Contact / visit
-    if (q.includes('contact') || q.includes('visit') || q.includes('location') || q.includes('headquarters') || q.includes('address')) {
-      return `The <strong>UAE Space Agency</strong> is headquartered in <strong>Abu Dhabi, UAE</strong>.<br><br>&#8226; Website: space.gov.ae<br>&#8226; The <strong>Mohammed Bin Rashid Space Centre (MBRSC)</strong> is located in Dubai<br><br>For inquiries about space programs, partnerships, or career opportunities, you can reach out through the official UAE Space Agency website.`;
-    }
-
-    // Careers / jobs
-    if (q.includes('career') || q.includes('job') || q.includes('work') || q.includes('hiring') || q.includes('internship')) {
-      return `The UAE space sector offers exciting career opportunities:<br><br>&#8226; The <strong>UAE Space Agency</strong> and <strong>MBRSC</strong> regularly recruit engineers, scientists, and researchers<br>&#8226; The <strong>UAE Astronaut Programme</strong> opens applications for astronaut candidates periodically<br>&#8226; Academic programmes and scholarships in space science are available through Emirati universities<br>&#8226; The <strong>National Space Programme</strong> invests in training Emirati nationals in space technology<br><br>Visit the official UAE Space Agency careers page for current openings.`;
+    // About / who
+    if (q.includes('about') || q.includes('who is') || q.includes('who are') || q.includes('stellar media') || q.includes('company')) {
+      return `<strong>Stellar Media</strong> is a trusted government media and communications partner with <strong>15+ years of experience</strong>. We deliver secure, compliant media production and digital communications that help government agencies:<br><br>&#8226; Engage citizens effectively<br>&#8226; Drive transparency and public awareness<br>&#8226; Achieve mission-critical objectives<br><br>We're an SBA-certified small business serving <strong>50+ government agencies</strong> with security-cleared personnel and GSA Schedule pricing.`;
     }
 
     // Greeting
     if (q.match(/^(hi|hello|hey|good morning|good evening|greetings|salaam|marhaba)/)) {
-      return `Hello! Welcome to the UAE Space Agency assistant. I'm here to help you learn about the UAE's space programmes, missions, and achievements. Feel free to ask about the <strong>Hope Mars Mission</strong>, <strong>UAE Astronaut Programme</strong>, <strong>satellites</strong>, or anything else space-related!`;
+      return `Hello! Welcome to the Stellar Media assistant. I'm here to help you learn about our <strong>services</strong>, <strong>credentials</strong>, <strong>process</strong>, and how we support government agencies. What would you like to know?`;
     }
 
     // Thank you
     if (q.match(/(thank|thanks|shukran)/)) {
-      return `You're welcome! If you have any more questions about the UAE's space programmes, feel free to ask anytime. Ad Astra!`;
+      return `You're welcome! If you have any more questions about our services or how we can support your agency, feel free to ask anytime.`;
     }
 
     // Default fallback
-    return `Great question! While I may not have specific information on that topic, here are some areas I can help with:<br><br>&#8226; <strong>Hope Mars Mission</strong> — The UAE's Mars orbiter<br>&#8226; <strong>UAE Astronaut Programme</strong> — Emirati astronauts<br>&#8226; <strong>Satellites</strong> — KhalifaSat, DubaiSat, MBZ-Sat<br>&#8226; <strong>Mars 2117</strong> — Long-term Mars settlement plan<br>&#8226; <strong>Rashid Rover</strong> — Lunar exploration<br>&#8226; <strong>Agency Mission</strong> — About the UAE Space Agency<br><br>Try asking about any of these topics!`;
+    return `Great question! Here are some topics I can help with:<br><br>&#8226; <strong>Our Services</strong> — Video, digital, communications, design & more<br>&#8226; <strong>Credentials</strong> — GSA Schedule, security clearances, 508 compliance<br>&#8226; <strong>Our Process</strong> — How we work with government agencies<br>&#8226; <strong>Case Studies</strong> — Proven results and client success stories<br>&#8226; <strong>Getting Started</strong> — Free consultation & proposals<br><br>Try asking about any of these topics!`;
   }
 
 });

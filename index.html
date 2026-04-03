@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Stellar Media | Government Media & Communications Partner</title>
   <meta name="description" content="Stellar Media delivers trusted media production, strategic communications, and digital solutions for government agencies. GSA-scheduled. Security-cleared.">
+  <meta property="og:title" content="Stellar Media | Government Media & Communications Partner">
+  <meta property="og:description" content="Stellar Media delivers secure, compliant media production and digital communications for government agencies. GSA-scheduled. Security-cleared.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Stellar Media | Government Media & Communications Partner">
+  <meta name="twitter:description" content="Trusted media production and strategic communications for 50+ government agencies.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -390,7 +396,7 @@
             </div>
           </div>
         </div>
-        <form class="contact__form" id="contactForm">
+        <form class="contact__form" id="contactForm" aria-label="Request a free consultation">
           <div class="form-group">
             <label for="name">Full Name *</label>
             <input type="text" id="name" name="name" required placeholder="John Smith">
@@ -427,7 +433,7 @@
   </section>
 
   <!-- Footer -->
-  <footer class="footer">
+  <footer class="footer" role="contentinfo">
     <div class="container">
       <div class="footer__inner">
         <div class="footer__brand">
@@ -465,9 +471,9 @@
     </div>
   </footer>
 
-  <!-- UAE Space Agency Chatbot -->
+  <!-- Stellar Media AI Assistant Chatbot -->
   <div class="chatbot" id="chatbot">
-    <button class="chatbot__toggle" id="chatbotToggle" aria-label="Open UAE Space Agency Assistant">
+    <button class="chatbot__toggle" id="chatbotToggle" aria-label="Open Stellar Media Assistant">
       <svg class="chatbot__toggle-icon chatbot__toggle-icon--open" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <path d="M12 2C6.48 2 2 6.04 2 11c0 2.76 1.36 5.22 3.5 6.84V22l3.94-2.16c.83.22 1.68.16 2.56.16 5.52 0 10-4.04 10-9S17.52 2 12 2z"/>
         <circle cx="8" cy="11" r="1" fill="currentColor"/>
@@ -484,13 +490,11 @@
         <div class="chatbot__header-info">
           <div class="chatbot__avatar">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M12 2L2 7l10 5 10-5-10-5z"/>
-              <path d="M2 17l10 5 10-5"/>
-              <path d="M2 12l10 5 10-5"/>
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
             </svg>
           </div>
           <div>
-            <h3 class="chatbot__header-title">UAE Space Agency</h3>
+            <h3 class="chatbot__header-title">Stellar Media</h3>
             <span class="chatbot__header-status">AI Assistant — Online</span>
           </div>
         </div>
@@ -498,18 +502,18 @@
       <div class="chatbot__messages" id="chatbotMessages">
         <div class="chatbot__message chatbot__message--bot">
           <div class="chatbot__message-content">
-            Welcome to the <strong>UAE Space Agency</strong> AI Assistant! I can help you learn about our missions, programs, and achievements. What would you like to know?
+            Welcome to <strong>Stellar Media</strong>! I can help you learn about our services, credentials, and how we support government agencies. How can I help?
           </div>
         </div>
         <div class="chatbot__suggestions" id="chatbotSuggestions">
-          <button class="chatbot__suggestion" data-query="Tell me about the Hope Mars Mission">Hope Mars Mission</button>
-          <button class="chatbot__suggestion" data-query="What are the UAE's space achievements?">Space Achievements</button>
-          <button class="chatbot__suggestion" data-query="Tell me about UAE astronaut programs">Astronaut Program</button>
-          <button class="chatbot__suggestion" data-query="What is the UAE Space Agency's mission?">Agency Mission</button>
+          <button class="chatbot__suggestion" data-query="What services does Stellar Media offer?">Our Services</button>
+          <button class="chatbot__suggestion" data-query="What are your government credentials?">Credentials</button>
+          <button class="chatbot__suggestion" data-query="How does your process work?">Our Process</button>
+          <button class="chatbot__suggestion" data-query="How can I request a proposal?">Get a Proposal</button>
         </div>
       </div>
       <form class="chatbot__input-area" id="chatbotForm">
-        <input type="text" class="chatbot__input" id="chatbotInput" placeholder="Ask about UAE space programs..." autocomplete="off">
+        <input type="text" class="chatbot__input" id="chatbotInput" placeholder="Ask about our services..." autocomplete="off">
         <button type="submit" class="chatbot__send" aria-label="Send message">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <line x1="22" y1="2" x2="11" y2="13"/>
